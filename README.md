@@ -14,11 +14,11 @@ x install glances
 
 ## Code insight
 
-Total: **119,538** lines of code across **561** files in the top 5 languages.
+Total: **119,580** lines of code across **561** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 76,388 | 9,241 | 19,162 | 420 |
+| Python | 76,430 | 9,248 | 19,178 | 420 |
 | ReStructuredText | 21,429 | 0 | 3,218 | 70 |
 | Json | 11,174 | 0 | 0 | 6 |
 | JavaScript | 5,531 | 2,455 | 571 | 57 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.5.9` (2026-11-07)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 34,041 · **Forks**: 1,850 · **Open issues**: 2,255 · **Contributors**: 259
+- **Stars**: 34,047 · **Forks**: 1,851 · **Open issues**: 2,256 · **Contributors**: 259
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 964 · **Open PRs**: 16 · **Closed issues**: 2166 · **Open issues**: 89 · **Commits**: 8168
+- **Releases**: 64 · **Merged PRs**: 965 · **Open PRs**: 16 · **Closed issues**: 2167 · **Open issues**: 89 · **Commits**: 8171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 30 | 4 | 2 | 3 | 85 |
-| last60d | 2026-10-03 | 2 | 69 | 8 | 15 | 4 | 216 |
-| 90d | 2026-09-03 | 3 | 105 | 9 | 28 | 4 | 441 |
-| last180d | 2026-06-05 | 5 | 156 | 10 | 61 | 8 | 606 |
-| 360d | 2025-12-07 | 10 | 208 | 13 | 127 | 17 | 1085 |
-| last720d | 2024-12-12 | 19 | 256 | 14 | 277 | 38 | 2123 |
+| 30d | 2026-11-04 | 1 | 30 | 4 | 3 | 3 | 87 |
+| last60d | 2026-10-05 | 2 | 69 | 8 | 15 | 4 | 218 |
+| 90d | 2026-09-05 | 3 | 106 | 9 | 29 | 4 | 443 |
+| last180d | 2026-06-07 | 5 | 155 | 10 | 62 | 8 | 608 |
+| 360d | 2025-12-09 | 10 | 209 | 13 | 125 | 17 | 1087 |
+| last720d | 2024-12-14 | 19 | 257 | 14 | 278 | 38 | 2126 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for glances lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:07:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:30:42Z._
