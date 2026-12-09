@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,073 · **Forks**: 1,855 · **Open issues**: 2,263 · **Contributors**: 263
+- **Stars**: 34,074 · **Forks**: 1,856 · **Open issues**: 2,263 · **Contributors**: 263
 
 ## Totals (cumulative)
 
@@ -57,12 +57,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 33 | 6 | 9 | 3 | 100 |
-| last60d | 2026-10-09 | 4 | 71 | 10 | 21 | 4 | 202 |
-| 90d | 2026-09-09 | 5 | 103 | 11 | 35 | 4 | 431 |
-| last180d | 2026-06-11 | 7 | 162 | 12 | 67 | 8 | 630 |
-| 360d | 2025-12-13 | 12 | 215 | 15 | 132 | 15 | 1104 |
-| last720d | 2024-12-18 | 21 | 264 | 16 | 287 | 36 | 2163 |
+| 30d | 2026-11-09 | 2 | 33 | 6 | 9 | 3 | 100 |
+| last60d | 2026-10-10 | 4 | 69 | 10 | 20 | 4 | 202 |
+| 90d | 2026-09-10 | 5 | 102 | 11 | 35 | 4 | 431 |
+| last180d | 2026-06-12 | 7 | 162 | 12 | 67 | 8 | 630 |
+| 360d | 2025-12-14 | 12 | 214 | 15 | 132 | 15 | 1104 |
+| last720d | 2024-12-19 | 21 | 264 | 16 | 287 | 35 | 2163 |
+
+## Distribution status
+
+Reported by **126** distros on [repology.org](https://repology.org/project/glances). **4** are ✅ on the latest upstream release, **94** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.5.8` | ⚠️ outdated |
+| Debian 14 | `4.5.8` | ⚠️ outdated |
+| Debian 13 | `4.3.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.3.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.4.0.3` | ⚠️ outdated |
+| Arch | `5.0.0.1` | ✅ latest |
+| Homebrew | `5.0.0` | ⚠️ outdated |
+| Fedora rawhide | `4.5.9` | ⚠️ outdated |
+| Nix unstable | `4.5.9` | ⚠️ outdated |
+| Void | `4.5.6` | ⚠️ outdated |
+| Alpine edge | `4.5.9` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.5.6` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for glances lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:37:48Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:25:32Z._
