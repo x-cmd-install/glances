@@ -1,247 +1,212 @@
-- repo: artix
-  subrepo: world
+- repo: homebrew
+  srcname: glances
+  visiblename: glances
+  version: 5.0.0
+  origversion: null
+  status: outdated
+  summary: Alternative to top/htop
+- repo: alpine_3_18
+  subrepo: community
   srcname: glances
   binname: glances
   visiblename: glances
-  version: 4.5.9
-  origversion: 4.5.9-1
-  status: newest
-  summary: CLI curses-based monitoring tool
+  version: 3.3.1.1
+  origversion: 3.3.1.1-r1
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
   licenses:
     - LGPL-3.0-or-later
-- repo: aur
-  srcname: glances-git
-  binname: glances-git
-  visiblename: glances-git
-  version: 4.0.7.r0.gb1b8ea6
-  origversion: 4.0.7.r0.gb1b8ea6-2
+- repo: alpine_3_18
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 3.3.1.1
+  origversion: 3.3.1.1-r1
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_18
+  subrepo: community
+  srcname: glances
+  binname: glances-pyc
+  visiblename: glances-pyc
+  version: 3.3.1.1
+  origversion: 3.3.1.1-r1
+  status: outdated
+  summary: Precompiled Python bytecode for glances
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: glances
+  binname: glances
+  visiblename: glances
+  version: 3.4.0.3
+  origversion: 3.4.0.3-r0
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 3.4.0.3
+  origversion: 3.4.0.3-r0
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: glances
+  binname: glances-pyc
+  visiblename: glances-pyc
+  version: 3.4.0.3
+  origversion: 3.4.0.3-r0
+  status: outdated
+  summary: Precompiled Python bytecode for glances
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: glances
+  binname: glances
+  visiblename: glances
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: glances
+  binname: glances-pyc
+  visiblename: glances-pyc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: Precompiled Python bytecode for glances
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: glances
+  binname: glances
+  visiblename: glances
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: glances
+  binname: glances-pyc
+  visiblename: glances-pyc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: Precompiled Python bytecode for glances
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: glances
+  binname: glances
+  visiblename: glances
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: glances
+  binname: glances-pyc
+  visiblename: glances-pyc
+  version: 3.4.0.5
+  origversion: 3.4.0.5-r1
+  status: outdated
+  summary: Precompiled Python bytecode for glances
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: homebrew
+  srcname: glances
+  visiblename: glances
+  version: HEAD
+  origversion: null
   status: rolling
-  summary: CLI curses-based monitoring tool
-  maintainers:
-    - willemw@aur
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.3.0.4
-  origversion: 3.3.0.4-r0
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.3.0.4
-  origversion: 3.3.0.4-r0
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.3.1.1
-  origversion: 3.3.1.1-r1
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.3.1.1
-  origversion: 3.3.1.1-r1
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: glances
-  binname: glances-pyc
-  visiblename: glances-pyc
-  version: 3.3.1.1
-  origversion: 3.3.1.1-r1
-  status: outdated
-  summary: Precompiled Python bytecode for glances
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.4.0.3
-  origversion: 3.4.0.3-r0
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.4.0.3
-  origversion: 3.4.0.3-r0
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: glances
-  binname: glances-pyc
-  visiblename: glances-pyc
-  version: 3.4.0.3
-  origversion: 3.4.0.3-r0
-  status: outdated
-  summary: Precompiled Python bytecode for glances
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: glances
-  binname: glances-pyc
-  visiblename: glances-pyc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: Precompiled Python bytecode for glances
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: glances
-  binname: glances-pyc
-  visiblename: glances-pyc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: Precompiled Python bytecode for glances
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: glances
-  binname: glances-doc
-  visiblename: glances-doc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: CLI curses based monitoring tool (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: glances
-  binname: glances-pyc
-  visiblename: glances-pyc
-  version: 3.4.0.5
-  origversion: 3.4.0.5-r1
-  status: outdated
-  summary: Precompiled Python bytecode for glances
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - LGPL-3.0-or-later
+  summary: Alternative to top/htop
 - repo: alpine_3_23
   subrepo: community
   srcname: glances
@@ -294,6 +259,32 @@
     - fcolista@alpinelinux.org
   licenses:
     - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: glances
+  binname: glances
+  visiblename: glances
+  version: 4.5.9
+  origversion: 4.5.9-r0
+  status: outdated
+  summary: CLI curses based monitoring tool
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: glances
+  binname: glances-doc
+  visiblename: glances-doc
+  version: 4.5.9
+  origversion: 4.5.9-r0
+  status: outdated
+  summary: CLI curses based monitoring tool (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - LGPL-3.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: glances
@@ -301,7 +292,7 @@
   visiblename: glances
   version: 4.5.9
   origversion: 4.5.9-r0
-  status: newest
+  status: outdated
   summary: CLI curses based monitoring tool
   maintainers:
     - fcolista@alpinelinux.org
@@ -314,7 +305,7 @@
   visiblename: glances-doc
   version: 4.5.9
   origversion: 4.5.9-r0
-  status: newest
+  status: outdated
   summary: CLI curses based monitoring tool (documentation)
   maintainers:
     - fcolista@alpinelinux.org
@@ -329,7 +320,7 @@
   visiblename: glances
   version: 4.5.9
   origversion: 4.5.9-alt1
-  status: newest
+  status: outdated
   summary: CLI curses based monitoring tool
   maintainers:
     - egori@altlinux.org
@@ -346,7 +337,7 @@
   visiblename: glances
   version: 4.5.9
   origversion: 4.5.9-alt1
-  status: newest
+  status: outdated
   summary: CLI curses based monitoring tool
   maintainers:
     - egori@altlinux.org
@@ -371,9 +362,32 @@
   srcname: glances
   binname: glances
   visiblename: glances
+  version: 5.0.0.1
+  origversion: 5.0.0.1-2
+  status: newest
+  summary: CLI curses-based monitoring tool
+  licenses:
+    - LGPL-3.0-or-later
+- repo: aur
+  srcname: glances-git
+  binname: glances-git
+  visiblename: glances-git
+  version: 4.0.7.r0.gb1b8ea6
+  origversion: 4.0.7.r0.gb1b8ea6-2
+  status: rolling
+  summary: CLI curses-based monitoring tool
+  maintainers:
+    - willemw@aur
+  licenses:
+    - LGPL-3.0-or-later
+- repo: artix
+  subrepo: world
+  srcname: glances
+  binname: glances
+  visiblename: glances
   version: 4.5.9
   origversion: 4.5.9-1
-  status: newest
+  status: outdated
   summary: CLI curses-based monitoring tool
   licenses:
     - LGPL-3.0-or-later
@@ -496,8 +510,8 @@
   binnames:
     - glances
   visiblename: glances
-  version: 4.5.7
-  origversion: 4.5.7-1.el10_3
+  version: 4.5.9
+  origversion: 4.5.9-1.el10_3
   status: outdated
   summary: A cross-platform system monitoring tool
   licenses:
@@ -528,34 +542,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-process
-- repo: fedora_39
-  subrepo: updates
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: 4.0.5
-  origversion: 4.0.5-2.fc39
-  status: outdated
-  summary: A cross-platform system monitoring tool
-  licenses:
-    - LGPL-3.0-only AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: 3.4.0
-  origversion: 3.4.0-3.fc39
-  status: legacy
-  summary: A cross-platform system monitoring tool
-  licenses:
-    - LGPL-3.0-only AND MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: glances
@@ -613,20 +599,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: 4.3.0.8
-  origversion: 4.3.0.8-5.fc43
-  status: legacy
-  summary: A cross-platform system monitoring tool
-  licenses:
-    - LGPL-3.0-only AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: glances
   binnames:
@@ -640,14 +612,28 @@
     - LGPL-3.0-only AND MIT
   categories:
     - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: glances
+  binnames:
+    - glances
+  visiblename: glances
+  version: 4.3.0.8
+  origversion: 4.3.0.8-5.fc43
+  status: legacy
+  summary: A cross-platform system monitoring tool
+  licenses:
+    - LGPL-3.0-only AND MIT
+  categories:
+    - Unspecified
 - repo: fedora_44
   subrepo: updates
   srcname: glances
   binnames:
     - glances
   visiblename: glances
-  version: 4.5.7
-  origversion: 4.5.7-1.fc44
+  version: 4.5.9
+  origversion: 4.5.9-1.fc44
   status: outdated
   summary: A cross-platform system monitoring tool
   licenses:
@@ -669,20 +655,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: updates
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: 4.5.7
-  origversion: 4.5.7-1.fc45
-  status: outdated
-  summary: A cross-platform system monitoring tool
-  licenses:
-    - LGPL-3.0-only AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: release
   srcname: glances
   binnames:
@@ -696,14 +668,28 @@
     - LGPL-3.0-only AND MIT
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: glances
+  binnames:
+    - glances
+  visiblename: glances
+  version: 4.5.9
+  origversion: 4.5.9-1.fc45
+  status: outdated
+  summary: A cross-platform system monitoring tool
+  licenses:
+    - LGPL-3.0-only AND MIT
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: glances
   binnames:
     - glances
   visiblename: glances
-  version: 4.5.7
-  origversion: 4.5.7-1.fc46
+  version: 4.5.9
+  origversion: 4.5.9-1.fc46
   status: outdated
   summary: A cross-platform system monitoring tool
   licenses:
@@ -716,7 +702,7 @@
   visiblename: sysutils/py-glances
   version: 4.5.9
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI curses based monitoring tool for GNU/Linux and BSD OS
   maintainers:
     - gasol.wu@gmail.com
@@ -780,22 +766,8 @@
   visiblename: glances
   version: 4.5.9
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform curses-based monitoring tool
-- repo: homebrew
-  srcname: glances
-  visiblename: glances
-  version: 4.5.9
-  origversion: null
-  status: newest
-  summary: Alternative to top/htop
-- repo: homebrew
-  srcname: glances
-  visiblename: glances
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Alternative to top/htop
 - repo: kali_rolling
   subrepo: main
   srcname: glances
@@ -837,17 +809,6 @@
     - LGPL-3
   categories:
     - sys-process
-- repo: nix_stable_25_11
-  srcname: glances
-  visiblename: glances
-  version: 4.3.3
-  origversion: null
-  status: outdated
-  summary: Cross-platform curses-based monitoring tool
-  maintainers:
-    - koral@mailoo.org
-  licenses:
-    - LGPL-3.0-only
 - repo: liguros_develop
   srcname: sys-process/glances
   visiblename: sys-process/glances
@@ -949,7 +910,7 @@
   visiblename: glances
   version: 4.5.9
   origversion: 4.5.9-1
-  status: newest
+  status: outdated
   summary: CLI curses-based monitoring tool
   licenses:
     - LGPL-3.0-or-later
@@ -958,8 +919,8 @@
   srcname: glances
   binname: glances
   visiblename: glances
-  version: 4.5.9
-  origversion: 4.5.9-1
+  version: 5.0.0.1
+  origversion: 5.0.0.1-2
   status: newest
   summary: CLI curses-based monitoring tool
   licenses:
@@ -969,8 +930,8 @@
   srcname: glances
   binname: glances
   visiblename: glances
-  version: 4.5.9
-  origversion: 4.5.9-1
+  version: 5.0.0.1
+  origversion: 5.0.0.1-2
   status: newest
   summary: CLI curses-based monitoring tool
   licenses:
@@ -1026,12 +987,35 @@
     - koral@mailoo.org
   licenses:
     - LGPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: glances
+  visiblename: glances
+  version: 4.3.3
+  origversion: null
+  status: outdated
+  summary: Cross-platform curses-based monitoring tool
+  maintainers:
+    - koral@mailoo.org
+  licenses:
+    - LGPL-3.0-only
 - repo: nix_stable_26_05
   srcname: glances
   visiblename: glances
   version: 4.5.9
   origversion: null
-  status: newest
+  status: outdated
+  summary: Cross-platform curses-based monitoring tool
+  maintainers:
+    - koral@mailoo.org
+    - prinn.dev@pm.me
+  licenses:
+    - LGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: glances
+  visiblename: glances
+  version: 4.5.9
+  origversion: null
+  status: outdated
   summary: Cross-platform curses-based monitoring tool
   maintainers:
     - koral@mailoo.org
@@ -1043,7 +1027,7 @@
   visiblename: glances
   version: 4.5.9
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform curses-based monitoring tool
   maintainers:
     - koral@mailoo.org
@@ -1078,19 +1062,8 @@
     - LGPL-3.0-only
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: glances
-  binname: glances
-  visiblename: glances
-  version: 4.5.9
-  origversion: 4.5.9-1
-  status: newest
-  summary: CLI curses-based monitoring tool
-  licenses:
-    - LGPL-3.0-or-later
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: glances
   binnames:
     - glances
@@ -1105,7 +1078,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: glances
   binnames:
     - glances
@@ -1147,9 +1120,9 @@
   srcname: sysutils/py-Glances
   binname: py314-Glances
   visiblename: sysutils/py-Glances
-  version: 4.5.9
+  version: 4.5.10
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform curses-based monitoring tool
   maintainers:
     - fox@netbsd.org
@@ -1174,17 +1147,9 @@
   srcname: Glances
   binname: Glances
   visiblename: Glances
-  version: 4.5.9
+  version: 5.0.0
   origversion: null
-  status: newest
-  summary: An all-in-one system monitoring tool
-- repo: pypi
-  srcname: Glances
-  binname: Glances
-  visiblename: Glances
-  version: 5.0.0rc1
-  origversion: null
-  status: devel
+  status: outdated
   summary: An all-in-one system monitoring tool
 - repo: raspbian_oldstable
   subrepo: main
@@ -1261,9 +1226,9 @@
   srcname: glances
   binname: glances
   visiblename: glances
-  version: 4.5.9
+  version: 4.5.10
   origversion: null
-  status: newest
+  status: outdated
   summary: Glances is a cross-platform system monitoring tool written in Python
   maintainers:
     - clint@eschberger.info
@@ -1274,7 +1239,7 @@
 - repo: t2
   srcname: glances
   visiblename: glances
-  version: 4.5.9
+  version: 5.0.0.1
   origversion: null
   status: newest
   summary: System monitoring tool
@@ -1402,6 +1367,20 @@
     - pangolin@vivaldi.net
   licenses:
     - LGPL-3.0-or-later
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: glances
+  binnames:
+    - glances
+  visiblename: glances
+  version: 1.7.3
+  origversion: 1.7.3-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: epel_7
   srcname: glances
   visiblename: glances
@@ -1422,6 +1401,20 @@
   status: outdated
   categories:
     - sys-process
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: glances
+  binnames:
+    - glances
+  visiblename: glances
+  version: "2.3"
+  origversion: 2.3-1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: npackd_stable
   srcname: com.github.nicolargo.Glances
@@ -1615,34 +1608,6 @@
     - LGPL-3.0-only
   categories:
     - Development/Languages/Python
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: 1.7.3
-  origversion: 1.7.3-2ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: glances
-  binnames:
-    - glances
-  visiblename: glances
-  version: "2.3"
-  origversion: 2.3-1build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
