@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,083 · **Forks**: 1,857 · **Open issues**: 2,264 · **Contributors**: 266
+- **Stars**: 34,092 · **Forks**: 1,857 · **Open issues**: 2,264 · **Contributors**: 266
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 977 · **Open PRs**: 13 · **Closed issues**: 2180 · **Open issues**: 84 · **Commits**: 8224
+- **Releases**: 66 · **Merged PRs**: 977 · **Open PRs**: 15 · **Closed issues**: 2180 · **Open issues**: 84 · **Commits**: 8224
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 38 | 1 | 11 | 2 | 109 |
-| last60d | 2026-10-11 | 4 | 71 | 5 | 21 | 3 | 211 |
-| 90d | 2026-09-11 | 5 | 105 | 6 | 37 | 3 | 440 |
-| last180d | 2026-06-13 | 7 | 167 | 7 | 69 | 7 | 639 |
-| 360d | 2025-12-15 | 12 | 219 | 10 | 134 | 14 | 1113 |
-| last720d | 2024-12-20 | 21 | 269 | 11 | 288 | 34 | 2176 |
+| 30d | 2026-11-11 | 2 | 38 | 3 | 11 | 2 | 109 |
+| last60d | 2026-10-12 | 3 | 70 | 7 | 21 | 3 | 211 |
+| 90d | 2026-09-12 | 5 | 103 | 8 | 37 | 3 | 440 |
+| last180d | 2026-06-14 | 6 | 167 | 9 | 68 | 7 | 639 |
+| 360d | 2025-12-16 | 12 | 218 | 12 | 133 | 14 | 1113 |
+| last720d | 2024-12-21 | 21 | 269 | 13 | 287 | 34 | 2176 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for glances lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:14:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:18Z._
