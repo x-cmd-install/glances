@@ -14,12 +14,12 @@ x install glances
 
 ## Code insight
 
-Total: **120,559** lines of code across **561** files in the top 5 languages.
+Total: **120,577** lines of code across **561** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 77,342 | 9,297 | 19,400 | 420 |
-| ReStructuredText | 21,439 | 0 | 3,219 | 70 |
+| ReStructuredText | 21,457 | 0 | 3,227 | 70 |
 | Json | 11,131 | 0 | 0 | 6 |
 | JavaScript | 5,629 | 2,468 | 583 | 57 |
 | Svg | 1,417 | 154 | 28 | 8 |
@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.0.0` (2026-12-05)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 34,112 · **Forks**: 1,859 · **Open issues**: 2,267 · **Contributors**: 270
+- **Stars**: 34,116 · **Forks**: 1,858 · **Open issues**: 2,269 · **Contributors**: 271
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 987 · **Open PRs**: 11 · **Closed issues**: 2184 · **Open issues**: 83 · **Commits**: 8249
+- **Releases**: 66 · **Merged PRs**: 988 · **Open PRs**: 12 · **Closed issues**: 2185 · **Open issues**: 84 · **Commits**: 8251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 45 | 4 | 14 | 2 | 96 |
-| last60d | 2026-10-15 | 3 | 79 | 6 | 22 | 3 | 203 |
-| 90d | 2026-09-15 | 5 | 110 | 7 | 39 | 3 | 440 |
-| last180d | 2026-06-17 | 6 | 177 | 8 | 67 | 6 | 650 |
-| 360d | 2025-12-19 | 12 | 226 | 10 | 135 | 14 | 1105 |
-| last720d | 2024-12-24 | 21 | 279 | 10 | 289 | 34 | 2184 |
-
-## Distribution status
-
-Reported by **126** distros on [repology.org](https://repology.org/project/glances). **7** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.5.8` | ⚠️ outdated |
-| Debian 14 | `4.5.8` | ⚠️ outdated |
-| Debian 13 | `4.3.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.3.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4.0.3` | ⚠️ outdated |
-| Arch | `5.0.0.1` | ✅ latest |
-| Homebrew | `5.0.0` | ⚠️ outdated |
-| Fedora rawhide | `4.5.9` | ⚠️ outdated |
-| Nix unstable | `4.5.9` | ⚠️ outdated |
-| Void | `4.5.6` | ⚠️ outdated |
-| Alpine edge | `5.0.0.1` | ✅ latest |
-| openSUSE Tumbleweed | `4.5.6` | ⚠️ outdated |
+| 30d | 2026-11-15 | 2 | 43 | 5 | 14 | 4 | 97 |
+| last60d | 2026-10-16 | 3 | 74 | 7 | 21 | 4 | 204 |
+| 90d | 2026-09-16 | 5 | 111 | 8 | 39 | 5 | 441 |
+| last180d | 2026-06-18 | 6 | 178 | 9 | 68 | 7 | 651 |
+| 360d | 2025-12-20 | 12 | 227 | 11 | 135 | 15 | 1106 |
+| last720d | 2024-12-25 | 21 | 280 | 11 | 289 | 35 | 2186 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for glances lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:32:43Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:05:51Z._
