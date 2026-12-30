@@ -14,12 +14,12 @@ x install glances
 
 ## Code insight
 
-Total: **122,937** lines of code across **567** files in the top 5 languages.
+Total: **123,344** lines of code across **568** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 79,657 | 9,472 | 19,962 | 426 |
-| ReStructuredText | 21,902 | 0 | 3,248 | 70 |
+| Python | 80,062 | 9,494 | 20,059 | 427 |
+| ReStructuredText | 21,904 | 0 | 3,248 | 70 |
 | Json | 10,726 | 0 | 0 | 6 |
 | JavaScript | 5,629 | 2,468 | 583 | 57 |
 | Svg | 1,417 | 154 | 28 | 8 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.0.1` (2026-12-24)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 34,156 · **Forks**: 1,898 · **Open issues**: 2,275 · **Contributors**: 291
+- **Stars**: 34,166 · **Forks**: 1,906 · **Open issues**: 2,275 · **Contributors**: 303
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 1059 · **Open PRs**: 43 · **Closed issues**: 2236 · **Open issues**: 39 · **Commits**: 8437
+- **Releases**: 67 · **Merged PRs**: 1077 · **Open PRs**: 36 · **Closed issues**: 2236 · **Open issues**: 39 · **Commits**: 8475
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 93 | 36 | 21 | 2 | 142 |
-| last60d | 2026-10-30 | 4 | 127 | 36 | 24 | 2 | 244 |
-| 90d | 2026-09-30 | 5 | 164 | 38 | 37 | 3 | 397 |
-| last180d | 2026-07-02 | 7 | 249 | 40 | 76 | 5 | 748 |
-| 360d | 2026-01-03 | 13 | 298 | 41 | 143 | 9 | 1189 |
-| last720d | 2025-01-08 | 18 | 349 | 42 | 294 | 22 | 2303 |
+| 30d | 2026-11-30 | 3 | 108 | 29 | 20 | 2 | 162 |
+| last60d | 2026-10-31 | 4 | 142 | 29 | 24 | 2 | 264 |
+| 90d | 2026-10-01 | 5 | 182 | 31 | 37 | 3 | 417 |
+| last180d | 2026-07-03 | 7 | 267 | 33 | 76 | 5 | 768 |
+| 360d | 2026-01-04 | 13 | 316 | 34 | 143 | 9 | 1209 |
+| last720d | 2025-01-09 | 18 | 367 | 35 | 292 | 22 | 2341 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for glances lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:38Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:28:57Z._
