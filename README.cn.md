@@ -14,25 +14,25 @@ x install glances
 
 ## 代码洞察
 
-合计: **123,906** 行代码（覆盖前 5 种语言、共 **571** 个文件）。
+合计: **124,866** 行代码（覆盖前 5 种语言、共 **574** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 80,618 | 9,536 | 20,193 | 430 |
-| ReStructuredText | 21,907 | 0 | 3,249 | 70 |
+| Python | 81,516 | 9,611 | 20,411 | 432 |
+| ReStructuredText | 21,922 | 0 | 3,253 | 70 |
 | Json | 10,726 | 0 | 0 | 6 |
-| JavaScript | 5,632 | 2,469 | 583 | 57 |
+| JavaScript | 5,672 | 2,482 | 589 | 58 |
 | Svg | 1,417 | 154 | 28 | 8 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.4 / 10**
+总评分: **7.6 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/19 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -43,26 +43,45 @@ x install glances
 ## 发布
 
 - **最新版本**: `v5.0.1` (2026-12-24)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2027-01-01
 
 ## 流行度
 
-- **Star**: 34,175 · **Fork**: 1,914 · **开放 issue**: 2,284 · **贡献者**: 314
+- **Star**: 34,181 · **Fork**: 1,922 · **开放 issue**: 2,287 · **贡献者**: 321
 
 ## 累计统计
 
-- **发布数**: 67 · **已合并 PR**: 1092 · **开放 PR**: 48 · **已关闭 issue**: 2236 · **开放 issue**: 48 · **提交数**: 8507
+- **发布数**: 67 · **已合并 PR**: 1111 · **开放 PR**: 54 · **已关闭 issue**: 2240 · **开放 issue**: 47 · **提交数**: 8559
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 121 | 41 | 19 | 11 | 179 |
-| last60d | 2026-11-01 | 4 | 157 | 41 | 24 | 11 | 281 |
-| 90d | 2026-10-02 | 5 | 197 | 43 | 37 | 12 | 434 |
-| last180d | 2026-07-04 | 7 | 282 | 45 | 76 | 14 | 785 |
-| 360d | 2026-01-05 | 13 | 331 | 46 | 143 | 18 | 1226 |
-| last720d | 2025-01-10 | 18 | 381 | 47 | 292 | 31 | 2373 |
+| 30d | 2026-12-02 | 3 | 141 | 47 | 23 | 10 | 0 |
+| last60d | 2026-11-02 | 4 | 177 | 47 | 28 | 10 | 0 |
+| 90d | 2026-10-03 | 5 | 217 | 49 | 41 | 11 | 0 |
+| last180d | 2026-07-05 | 7 | 302 | 51 | 80 | 13 | 0 |
+| 360d | 2026-01-06 | 13 | 350 | 52 | 147 | 17 | 0 |
+| last720d | 2025-01-11 | 18 | 400 | 53 | 295 | 30 | 2424 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/glances) 上共有 **128** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**88** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.5.8` | ⚠️ outdated |
+| Debian 14 | `4.5.8` | ⚠️ outdated |
+| Debian 13 | `4.3.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.3.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.4.0.3` | ⚠️ outdated |
+| Arch | `5.0.1` | ✅ latest |
+| Homebrew | `5.0.1` | ✅ latest |
+| Fedora rawhide | `4.5.9` | ⚠️ outdated |
+| Nix unstable | `5.0.1` | ✅ latest |
+| Void | `4.5.6` | ⚠️ outdated |
+| Alpine edge | `5.0.1` | ✅ latest |
+| openSUSE Tumbleweed | `5.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -73,4 +92,4 @@ glances 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:22:51Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:56:15Z._
