@@ -2,12 +2,12 @@ about:
   description: "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems."
   license: NOASSERTION
   homepage: http://nicolargo.github.io/glances/
-  head: 60a9ac0
+  head: 21d5004
   archived: false
   latestVersion: "v5.0.1"
   latestRelease: "v5.0.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:56:00Z
+  collectedAt: 2027-01-02T06:17:08Z
 timeline:
   created: 2011-12-04
   lastCommit: 2027-01-01
@@ -15,17 +15,17 @@ timeline:
   lastRelease: 2026-12-24
   lastPrerelease: 
 popularity:
-  star: 34181
+  star: 34187
   watcher: 488
-  fork: 1922
+  fork: 1928
   release: 67
-  contributor: 321
-  pullRequest: 1508
-  issue: 2287
+  contributor: 328
+  pullRequest: 1530
+  issue: 2288
 language:
-  Python: 4424133
-  Vue: 243390
-  JavaScript: 215218
+  Python: 4481262
+  Vue: 243180
+  JavaScript: 217666
   CSS: 27440
   Shell: 17020
   Makefile: 16293
@@ -33,76 +33,76 @@ language:
   Jupyter Notebook: 6324
   Jinja: 3874
   HTML: 3060
-totalBytes: 4966181
+totalBytes: 5025548
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
-    mergedPR: 141
-    openPR: 47
-    closedIssue: 23
-    openIssue: 10
-    commit: 0
+    mergedPR: 168
+    openPR: 41
+    closedIssue: 26
+    openIssue: 7
+    commit: 244
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
-    mergedPR: 177
-    openPR: 47
-    closedIssue: 28
-    openIssue: 10
-    commit: 0
+    mergedPR: 205
+    openPR: 41
+    closedIssue: 32
+    openIssue: 7
+    commit: 346
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
-    mergedPR: 217
-    openPR: 49
-    closedIssue: 41
-    openIssue: 11
-    commit: 0
+    mergedPR: 244
+    openPR: 43
+    closedIssue: 45
+    openIssue: 8
+    commit: 499
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 7
-    mergedPR: 302
-    openPR: 51
-    closedIssue: 80
-    openIssue: 13
-    commit: 0
+    mergedPR: 330
+    openPR: 45
+    closedIssue: 84
+    openIssue: 10
+    commit: 850
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 13
-    mergedPR: 350
-    openPR: 52
-    closedIssue: 147
-    openIssue: 17
-    commit: 0
+    mergedPR: 378
+    openPR: 46
+    closedIssue: 151
+    openIssue: 14
+    commit: 1291
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 18
-    mergedPR: 400
-    openPR: 53
-    closedIssue: 295
-    openIssue: 30
-    commit: 2424
+    mergedPR: 428
+    openPR: 47
+    closedIssue: 299
+    openIssue: 27
+    commit: 2485
 total:
   release: 67
-  mergedPR: 1111
-  openPR: 54
-  closedIssue: 2240
-  openIssue: 47
-  commit: 8559
+  mergedPR: 1139
+  openPR: 48
+  closedIssue: 2244
+  openIssue: 44
+  commit: 8621
 ---
 path: /home/runner/.x-repo/github.com/nicolargo/glances
-collectedAt: 2027-01-01T06:56:08Z
+collectedAt: 2027-01-02T06:17:18Z
 loc:
   Python:
-    code: 81516
-    comments: 9611
-    blanks: 20411
-    files: 432
+    code: 82347
+    comments: 9651
+    blanks: 20584
+    files: 434
   ReStructuredText:
-    code: 21922
+    code: 21929
     comments: 0
-    blanks: 3253
+    blanks: 3254
     files: 70
   Json:
     code: 10726
@@ -110,9 +110,9 @@ loc:
     blanks: 0
     files: 6
   JavaScript:
-    code: 5672
-    comments: 2482
-    blanks: 589
+    code: 5711
+    comments: 2487
+    blanks: 593
     files: 58
   Svg:
     code: 1417
@@ -186,8 +186,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 32375
-    blanks: 10540
+    comments: 32376
+    blanks: 10541
     files: 106
   Text:
     code: 0
@@ -195,10 +195,10 @@ loc:
     blanks: 171
     files: 11
 total:
-  code: 148998
-  comments: 58042
-  blanks: 39925
-  files: 766
+  code: 149875
+  comments: 58085
+  blanks: 40104
+  files: 768
 ---
 date: "2026-12-28"
 repo:
